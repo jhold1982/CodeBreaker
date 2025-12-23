@@ -6,17 +6,20 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		648763CD2EDC9E16000FF926 /* CodeBreakerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 648763C92EDC9E16000FF926 /* CodeBreakerApp.swift */; };
+		648763CE2EDC9E16000FF926 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 648763CA2EDC9E16000FF926 /* ContentView.swift */; };
+		648763D22EDC9E74000FF926 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 648763D02EDC9E74000FF926 /* Assets.xcassets */; };
+		64F520E02EE1DEC7001255C1 /* MatchMarker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64F520DF2EE1DEC7001255C1 /* MatchMarker.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		648763BA2EDC9DF9000FF926 /* CodeBreaker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CodeBreaker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		648763C92EDC9E16000FF926 /* CodeBreakerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodeBreakerApp.swift; sourceTree = "<group>"; };
+		648763CA2EDC9E16000FF926 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		648763D02EDC9E74000FF926 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		64F520DF2EE1DEC7001255C1 /* MatchMarker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchMarker.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		648763BC2EDC9DF9000FF926 /* CodeBreaker */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = CodeBreaker;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		648763B72EDC9DF9000FF926 /* Frameworks */ = {
@@ -32,7 +35,7 @@
 		648763B12EDC9DF9000FF926 = {
 			isa = PBXGroup;
 			children = (
-				648763BC2EDC9DF9000FF926 /* CodeBreaker */,
+				648763CB2EDC9E16000FF926 /* CodeBreaker */,
 				648763BB2EDC9DF9000FF926 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +46,41 @@
 				648763BA2EDC9DF9000FF926 /* CodeBreaker.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		648763CB2EDC9E16000FF926 /* CodeBreaker */ = {
+			isa = PBXGroup;
+			children = (
+				648763D32EDC9E79000FF926 /* Main */,
+				64F520E12EE1E345001255C1 /* Views */,
+				648763D12EDC9E74000FF926 /* Assets */,
+			);
+			path = CodeBreaker;
+			sourceTree = "<group>";
+		};
+		648763D12EDC9E74000FF926 /* Assets */ = {
+			isa = PBXGroup;
+			children = (
+				648763D02EDC9E74000FF926 /* Assets.xcassets */,
+			);
+			path = Assets;
+			sourceTree = "<group>";
+		};
+		648763D32EDC9E79000FF926 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				648763C92EDC9E16000FF926 /* CodeBreakerApp.swift */,
+				648763CA2EDC9E16000FF926 /* ContentView.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		64F520E12EE1E345001255C1 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				64F520DF2EE1DEC7001255C1 /* MatchMarker.swift */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +97,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				648763BC2EDC9DF9000FF926 /* CodeBreaker */,
 			);
 			name = CodeBreaker;
 			packageProductDependencies = (
@@ -109,6 +144,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				648763D22EDC9E74000FF926 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +155,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				648763CD2EDC9E16000FF926 /* CodeBreakerApp.swift in Sources */,
+				64F520E02EE1DEC7001255C1 /* MatchMarker.swift in Sources */,
+				648763CE2EDC9E16000FF926 /* ContentView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
